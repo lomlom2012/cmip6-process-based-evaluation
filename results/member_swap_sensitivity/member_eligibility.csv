@@ -1,0 +1,16 @@
+Model,Scope,Eligible,Metrics swapped,Baseline-missing metrics,Reason
+MPI-ESM1-2-LR,Jet dynamics,50,17,0,Complete paired coverage
+MPI-ESM1-2-LR,SPNA SST,50,6,6,Complete paired coverage
+MPI-ESM1-2-LR,Temperature extremes,50,15,1,Complete paired coverage
+MPI-ESM1-2-LR,Precipitation extremes,50,11,0,Complete paired coverage
+MPI-ESM1-2-LR,Overall rank,50,49,7,Complete paired coverage
+UKESM1-0-LL,Jet dynamics,16,17,0,Complete paired coverage
+UKESM1-0-LL,SPNA SST,16,12,0,Complete paired coverage
+UKESM1-0-LL,Temperature extremes,16,16,0,Complete paired coverage
+UKESM1-0-LL,Precipitation extremes,16,11,0,Complete paired coverage
+UKESM1-0-LL,Overall rank,16,56,0,Complete paired coverage
+CanESM5,Jet dynamics,25,17,0,Complete paired coverage
+CanESM5,SPNA SST,25,12,0,Complete paired coverage
+CanESM5,Temperature extremes,10,16,0,Complete paired coverage
+CanESM5,Precipitation extremes,25,11,0,Complete paired coverage
+CanESM5,Overall rank,10,56,0,Complete paired coverage

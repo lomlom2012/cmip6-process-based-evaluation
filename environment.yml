@@ -1,0 +1,40 @@
+name: cmip6-evaluation
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.11
+
+  # Numerical analysis
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+
+  # Climate data processing
+  - xarray
+  - netcdf4
+  - h5netcdf
+  - cftime
+  - dask
+  - bottleneck
+
+  # Regridding
+  - xesmf
+  - esmpy
+
+  # Visualisation
+  - matplotlib
+  - seaborn
+  - cartopy
+
+  # Notebooks
+  - jupyterlab
+  - ipykernel
+  - notebook
+
+  # jet diagnostics
+  - pip
+  - pip:
+      - jsmetrics
