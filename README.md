@@ -63,12 +63,6 @@ conda env create -f environment.yml
 conda activate cmip6-evaluation
 ```
 
-Launch JupyterLab using:
-
-```bash
-jupyter lab
-```
-
 Additional dependencies for the jet diagnostics are described below.
 
 ## Reproducing the manuscript figures
@@ -81,7 +75,7 @@ Open and execute:
 evaluation/results.ipynb
 ```
 
-The notebook is organised in manuscript order and uses relative paths. It should be executed with `evaluation/` as the working directory.
+The notebook is organised in manuscript order and uses relative paths.
 
 Generated figures are saved to `figures/`, and numerical ranking and sensitivity results are saved to `results/`.
 
@@ -100,7 +94,6 @@ Generated figures are saved to `figures/`, and numerical ranking and sensitivity
 
 The notebook can be executed independently of the preprocessing, diagnostic and metric calculation scripts.
 
-Cartopy may download Natural Earth map features automatically on first use.
 
 ## Reproducing the full evaluation
 
@@ -110,7 +103,7 @@ The full evaluation workflow is organised into four stages.
 
 The scripts in `preprocessing/` prepare the climate model and reanalysis data for diagnostic calculation, including regridding to a common 2° × 2° horizontal grid where required.
 
-The original data extraction was performed using internal Met Office data-access tools. These tools are not distributed with this repository. Equivalent input datasets can be obtained from the public archives listed below.
+The original data extraction was performed using internal Met Office CMIP data-access tools. These tools are not distributed with this repository. Equivalent input datasets can be obtained from the public archives listed below.
 
 Input and output paths should be configured according to the local data storage structure.
 
@@ -211,7 +204,7 @@ The Woollings et al. (2010) jet diagnostic is calculated using the `jsmetrics` P
 
 The object-based eddy-driven jet diagnostic uses the implementation accompanying Pérez et al. (2024).
 
-- [Original implementation](INSERT_REPOSITORY_URL)
+- [Original implementation]((https://github.com/scjpleeds/EDJO-identification))
 
 The external implementation should be obtained separately when reproducing the object-based jet diagnostics.
 
@@ -231,9 +224,7 @@ Mercer, G. et al. Sensitivity of process-based climate model evaluation to inter
 
 ### Software
 
-Mercer, G. (2026). Process-based evaluation of CMIP6 climate models for Europe (v1.0.0). Zenodo.
-
-DOI: `INSERT_ZENODO_DOI`
+Mercer, G. (2026). Process-based evaluation of CMIP6 climate models for Europe (v1.0.0).
 
 ## Acknowledgements
 
@@ -243,7 +234,7 @@ We acknowledge the Copernicus Climate Change Service and the European Centre for
 
 ## Licence
 
-The source code is distributed under the licence specified in the [LICENSE](LICENSE) file.
+The source code is distributed under the licence specified in the [LICENSE] file.
 
 Third-party software and datasets remain subject to their respective licences and terms of use.
 
