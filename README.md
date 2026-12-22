@@ -204,7 +204,7 @@ The Woollings et al. (2010) jet diagnostic is calculated using the `jsmetrics` P
 
 The object-based eddy-driven jet diagnostic uses the implementation accompanying Pérez et al. (2024).
 
-- [Original implementation]((https://github.com/scjpleeds/EDJO-identification))
+- [Original implementation]((https://github.com/scjpleeds/EDJO-identification)
 
 The external implementation should be obtained separately when reproducing the object-based jet diagnostics.
 
